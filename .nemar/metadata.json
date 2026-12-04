@@ -1,0 +1,122 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Quiroga Forero, Alejandro": {
+      "orcid": "0000-0002-3657-1142",
+      "affiliations": [
+        {
+          "name": "Universidad Nacional de Entre Ríos",
+          "identifier": "https://ror.org/01wgfva68",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Universidad Nacional del Litoral",
+          "identifier": "https://ror.org/00pt8r998",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Acevedo, Rubén Carlos": {
+      "orcid": "0000-0002-2057-2925",
+      "affiliations": [
+        {
+          "name": "Universidad Nacional de Entre Ríos",
+          "identifier": "https://ror.org/01wgfva68",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Rufiner, Hugo Leonardo": {
+      "orcid": "0000-0002-1083-5891",
+      "affiliations": [
+        {
+          "name": "Universidad Nacional del Litoral",
+          "identifier": "https://ror.org/00pt8r998",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.17980607",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001095",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001095",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.17980608",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Universidad Nacional de Entre Ríos (UNER)",
+      "award_number": "PID-UNER 6235"
+    },
+    {
+      "funder_name": "Agencia Nacional de Promoción Científica y Tecnológica (ANPCyT)",
+      "award_number": "PICT 2017-4596"
+    }
+  ],
+  "title": "Motor BCI Dataset - Dataset A (Calibration)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "2.89 GB (482 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".svg",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "EEG recordings from 30 healthy volunteers performing the calibration stage of a simulated motor-rehabilitation brain-computer interface (BCI) protocol. Participants followed visual cues to rest or to execute brief hand (upper) or foot (lower) movements on the left or right side, recorded with a 32-channel EEG system at 500 Hz. The dataset is one of three sibling BIDS datasets (calibration, open-loop, closed-loop) from the same session, and includes event annotations and data-quality documentation.",
+  "methods_description": "32-channel passive Ag/AgCl EEG (ANT Neuro waveguard cap, extended 10-10 system) with an ANT Neuro eego amplifier at 500 Hz, CPz reference and AFz ground. Visual cues instructed rest or left/right hand or foot movement over 4 runs per limb. An event-synchronisation system generated TTL-triggered markers on cue changes.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "motor execution"
+    },
+    {
+      "term": "Rehabilitation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012046"
+    },
+    {
+      "term": "calibration"
+    }
+  ],
+  "source_hash": "adf1b114742e7deddd99622775203d4523cf4ba2c56303653ce6315e3a447ff3"
+}
