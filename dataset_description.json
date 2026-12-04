@@ -1,0 +1,35 @@
+{
+  "Name": "Motor BCI Dataset - Dataset A (Calibration)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "EthicsApprovals": [
+    "Approved by the Central Bioethics Committee of the Province of Entre Ríos, Argentina. Listed in the Argentine National Registry of Health Research under number IS004678. Registered at ClinicalTrials.gov under identifier NCT06861517."
+  ],
+  "Funding": [
+    "Universidad Nacional de Entre Ríos (UNER), PID-UNER 6235",
+    "Agencia Nacional de Promoción Científica y Tecnológica (ANPCyT), PICT 2017-4596"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Manual BIDS conversion",
+      "Description": "Raw per-run CSV exports from OpenViBE/custom Python acquisition software were converted to BrainVision format and reorganized into BIDS. See ../code/ for the conversion script and ../sourcedata/ for the original CSV exports (shared across Dataset_A, Dataset_B and Dataset_C)."
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.17980607",
+      "URL": "https://zenodo.org/records/23371567"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Quiroga Forero, Alejandro",
+    "Acevedo, Rubén Carlos",
+    "Rufiner, Hugo Leonardo"
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/23371567"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

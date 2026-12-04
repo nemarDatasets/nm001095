@@ -1,0 +1,54 @@
+Brain Vision Data Exchange Marker File, Version 1.0
+; Exported using pybv 0.8.1
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-17_task-lower_run-01_eeg.eeg
+
+[Marker Infos]
+; Each entry: Mk<Marker number>=<Type>,<Description>,<Position in data points>,
+;             <Size in data points>, <Channel number (0 = marker is related to all channels)>
+;             <Date (YYYYMMDDhhmmssuuuuuu)>
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in type or description text are coded as "\1".
+Mk1=Comment,Rest,8922,1,0
+Mk2=Comment,Left,10488,1,0
+Mk3=Comment,Rest,11882,1,0
+Mk4=Comment,Left,14567,1,0
+Mk5=Comment,Rest,15961,1,0
+Mk6=Comment,Right,18575,1,0
+Mk7=Comment,Rest,19958,1,0
+Mk8=Comment,Left,22825,1,0
+Mk9=Comment,Rest,24211,1,0
+Mk10=Comment,Right,27216,1,0
+Mk11=Comment,Rest,28608,1,0
+Mk12=Comment,Left,31626,1,0
+Mk13=Comment,Rest,33011,1,0
+Mk14=Comment,Left,35646,1,0
+Mk15=Comment,Rest,37031,1,0
+Mk16=Comment,Left,39675,1,0
+Mk17=Comment,Rest,41060,1,0
+Mk18=Comment,Right,43773,1,0
+Mk19=Comment,Rest,45168,1,0
+Mk20=Comment,Left,48025,1,0
+Mk21=Comment,Rest,49419,1,0
+Mk22=Comment,Right,52415,1,0
+Mk23=Comment,Rest,53818,1,0
+Mk24=Comment,Right,56594,1,0
+Mk25=Comment,Rest,57997,1,0
+Mk26=Comment,Left,61004,1,0
+Mk27=Comment,Rest,62390,1,0
+Mk28=Comment,Right,65153,1,0
+Mk29=Comment,Rest,66548,1,0
+Mk30=Comment,Right,69474,1,0
+Mk31=Comment,Rest,70867,1,0
+Mk32=Comment,Right,73954,1,0
+Mk33=Comment,Rest,75346,1,0
+Mk34=Comment,Right,78124,1,0
+Mk35=Comment,Rest,79516,1,0
+Mk36=Comment,Right,82403,1,0
+Mk37=Comment,Rest,83796,1,0
+Mk38=Comment,Left,86554,1,0
+Mk39=Comment,Rest,87940,1,0
+Mk40=Comment,Left,90884,1,0
+Mk41=Comment,Rest,92269,1,0
