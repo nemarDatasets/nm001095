@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Motor BCI Dataset - Dataset A (Calibration)",
+  "description": "EEG recordings from 30 healthy volunteers performing the calibration stage of a simulated motor-rehabilitation brain-computer interface (BCI) protocol. Participants followed visual cues to rest or to perform brief hand (upper) or foot (lower) movements on the left or right side, recorded with a 32-channel EEG system at 500 Hz. This is one of three sibling datasets (calibration, open-loop, closed-loop) from the same session, converted to BIDS with event annotations and technical validation.",
+  "methods_description": "32-channel EEG was recorded with passive Ag/AgCl electrodes (ANT Neuro waveguard cap, extended 10-10 system) and an ANT Neuro eego amplifier at 500 Hz, with CPz reference and AFz ground. Each of 4 runs per limb contained 21 rest cues and 20 movement cues (10 left, 10 right). TTL-triggered markers synchronised to on-screen cue changes were stored as events.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Quiroga Forero, Alejandro": {
       "orcid": "0000-0002-3657-1142",
@@ -38,6 +43,31 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "motor execution"
+    },
+    {
+      "term": "Rehabilitation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012046"
+    },
+    {
+      "term": "calibration"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.17980607",
@@ -70,14 +100,11 @@
       "award_number": "PICT 2017-4596"
     }
   ],
-  "title": "Motor BCI Dataset - Dataset A (Calibration)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "2.89 GB (482 files)"
   ],
@@ -89,34 +116,8 @@
     ".svg",
     ".tsv",
     ".vhdr",
-    ".vmrk"
-  ],
-  "description": "EEG recordings from 30 healthy volunteers performing the calibration stage of a simulated motor-rehabilitation brain-computer interface (BCI) protocol. Participants followed visual cues to rest or to execute brief hand (upper) or foot (lower) movements on the left or right side, recorded with a 32-channel EEG system at 500 Hz. The dataset is one of three sibling BIDS datasets (calibration, open-loop, closed-loop) from the same session, and includes event annotations and data-quality documentation.",
-  "methods_description": "32-channel passive Ag/AgCl EEG (ANT Neuro waveguard cap, extended 10-10 system) with an ANT Neuro eego amplifier at 500 Hz, CPz reference and AFz ground. Visual cues instructed rest or left/right hand or foot movement over 4 runs per limb. An event-synchronisation system generated TTL-triggered markers on cue changes.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "motor imagery"
-    },
-    {
-      "term": "motor execution"
-    },
-    {
-      "term": "Rehabilitation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012046"
-    },
-    {
-      "term": "calibration"
-    }
+    ".vmrk",
+    ".yml"
   ],
   "source_hash": "adf1b114742e7deddd99622775203d4523cf4ba2c56303653ce6315e3a447ff3"
 }
