@@ -110,7 +110,7 @@ ClinicalTrials.gov (NCT06861517).
 
 ## Citation and contact
 
-Quiroga Forero, Alejandro, Acevedo, Rubén Carlos, Rufiner, Hugo Leonardo. "Motor BCI Dataset - Dataset A (Calibration)". https://zenodo.org/records/23371567. This deposit is a signal-identical BIDS conversion of that release.
+Quiroga Forero, Alejandro, Acevedo, Rubén Carlos, Rufiner, Hugo Leonardo. "An annotated 32-channel EEG dataset of hand and ankle motor tasks for brain-computer interface feature-extraction benchmarking." (Zenodo Version 2, https://doi.org/10.5281/zenodo.23371567). This NEMAR release contains the calibration subset (`Dataset_A.zip`: `Motor BCI Dataset - Dataset A (Calibration)`); concept DOI `10.5281/zenodo.17980607` groups earlier releases as historical context.
 
 ## Conversion
 
@@ -123,4 +123,4 @@ Converted to BIDS EEG (`DatasetType`: `raw`) using Manual BIDS conversion withou
 
 ## At a glance
 
-- 30 participant(s); 240 EEG recording(s); task(s): lower, upper (conversion is signal-identical; details in Conversion above).
+- 30 participant(s); 240 EEG recording(s); task(s): lower, upper.

@@ -17,19 +17,21 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.5281/zenodo.17980607",
+      "DOI": "10.5281/zenodo.23371567",
+      "Version": "2",
       "URL": "https://zenodo.org/records/23371567"
     }
   ],
   "License": "CC-BY-4.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "Authors": [
     "Quiroga Forero, Alejandro",
     "Acevedo, Rubén Carlos",
     "Rufiner, Hugo Leonardo"
   ],
   "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.23371567",
     "https://zenodo.org/records/23371567"
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite Zenodo v2 \"An annotated 32-channel EEG dataset of hand and ankle motor tasks for brain-computer interface feature-extraction benchmarking.\" (Quiroga Forero, A., Acevedo, R.C., & Rufiner, H.L., https://doi.org/10.5281/zenodo.23371567, Version 2); this NEMAR deposit is the calibration subset (Dataset_A.zip)."
 }
