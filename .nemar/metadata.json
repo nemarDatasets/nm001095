@@ -2,30 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Motor BCI Dataset - Dataset A (Calibration)",
-  "description": "EEG recordings from 30 healthy volunteers performing the calibration stage of a simulated motor-rehabilitation brain-computer interface (BCI) protocol. Participants followed visual cues to rest or to perform brief hand (upper) or foot (lower) movements on the left or right side, recorded with a 32-channel EEG system at 500 Hz. This is one of three sibling datasets (calibration, open-loop, closed-loop) from the same session, converted to BIDS with event annotations and technical validation.",
-  "methods_description": "32-channel EEG was recorded with passive Ag/AgCl electrodes (ANT Neuro waveguard cap, extended 10-10 system) and an ANT Neuro eego amplifier at 500 Hz, with CPz reference and AFz ground. Each of 4 runs per limb contained 21 rest cues and 20 movement cues (10 left, 10 right). TTL-triggered markers synchronised to on-screen cue changes were stored as events.",
+  "description": "A 32-channel EEG dataset from 30 healthy volunteers performing the calibration stage of a simulated motor-rehabilitation brain-computer interface protocol. Participants responded to visual cues by resting or briefly moving the left or right hand (upper-limb task) or foot (lower-limb task). Data are organized in BIDS with event annotations and documented data-quality notes. They are intended for benchmarking feature-extraction methods for motor BCIs.",
+  "methods_description": "EEG was recorded with a 32-channel ANT Neuro waveguard cap (extended 10-10 system, passive Ag/AgCl electrodes) and an ANT Neuro eego amplifier (24-bit) at 500 Hz, with a CPz reference and AFz ground. Each of 4 runs per limb contained 21 rest cues and 20 movement cues (10 left, 10 right). An event-synchronisation system generated TTL-triggered markers when the on-screen cues changed.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "EEG Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "sizes": [
-    "2.9 GB (482 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".html",
-    ".json",
-    ".md",
-    ".svg",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "source_hash": "adf1b114742e7deddd99622775203d4523cf4ba2c56303653ce6315e3a447ff3",
   "authors": {
     "Quiroga Forero, Alejandro": {
       "orcid": "0000-0002-3657-1142",
@@ -70,7 +50,6 @@
     {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
@@ -80,9 +59,7 @@
       "term": "motor execution"
     },
     {
-      "term": "Rehabilitation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012046"
+      "term": "rehabilitation"
     },
     {
       "term": "calibration"
@@ -108,6 +85,11 @@
       "identifier": "10.5281/zenodo.17980608",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.5281/zenodo.17980607",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "funding_references": [
@@ -119,5 +101,25 @@
       "funder_name": "Agencia Nacional de Promoción Científica y Tecnológica (ANPCyT)",
       "award_number": "PICT 2017-4596"
     }
-  ]
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "2.89 GB (482 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".svg",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "07172bdb9cd75d3ddb99c250ae14d0bdd06b878f54f4f1975a12c00f988edb2c"
 }
