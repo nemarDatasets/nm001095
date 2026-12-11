@@ -1,5 +1,5 @@
 {
-  "Name": "Motor BCI Dataset - Dataset A (Calibration)",
+  "Name": "Motor BCI EEG Dataset - Dataset A (Calibration)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "EthicsApprovals": [
@@ -12,7 +12,7 @@
   "GeneratedBy": [
     {
       "Name": "Manual BIDS conversion",
-      "Description": "Raw per-run CSV exports from OpenViBE/custom Python acquisition software were converted to BrainVision format and reorganized into BIDS. See ../code/ for the conversion script and ../sourcedata/ for the original CSV exports (shared across Dataset_A, Dataset_B and Dataset_C)."
+      "Description": "Raw per-run CSV exports from OpenViBE/custom Python acquisition software (Dataset_A.zip in Zenodo v2 10.5281/zenodo.23371567) were converted to BrainVision format and reorganized into BIDS. Conversion scripts and raw CSV exports are hosted on Zenodo v2."
     }
   ],
   "SourceDatasets": [
@@ -23,7 +23,7 @@
     }
   ],
   "License": "CC-BY-4.0",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "Authors": [
     "Quiroga Forero, Alejandro",
     "Acevedo, Rubén Carlos",

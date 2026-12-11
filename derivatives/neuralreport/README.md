@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Motor BCI Dataset - Dataset A (Calibration)`.
+Automated signal quality and feasibility summary for `Motor BCI EEG Dataset - Dataset A (Calibration)`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

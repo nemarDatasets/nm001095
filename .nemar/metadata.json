@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Motor BCI Dataset - Dataset A (Calibration)",
+  "title": "Motor BCI EEG Dataset - Dataset A (Calibration)",
   "description": "A 32-channel EEG dataset from 30 healthy volunteers performing the calibration stage of a simulated motor-rehabilitation brain-computer interface protocol. Participants responded to visual cues by resting or briefly moving the left or right hand (upper-limb task) or foot (lower-limb task). Data are organized in BIDS with event annotations and documented data-quality notes. They are intended for benchmarking feature-extraction methods for motor BCIs.",
   "methods_description": "EEG was recorded with a 32-channel ANT Neuro waveguard cap (extended 10-10 system, passive Ag/AgCl electrodes) and an ANT Neuro eego amplifier (24-bit) at 500 Hz, with a CPz reference and AFz ground. Each of 4 runs per limb contained 21 rest cues and 20 movement cues (10 left, 10 right). An event-synchronisation system generated TTL-triggered markers when the on-screen cues changed.",
   "license": "CC-BY-4.0",
@@ -87,7 +87,7 @@
       "relation_type": "IsDerivedFrom"
     },
     {
-      "identifier": "10.5281/zenodo.17980607",
+      "identifier": "10.5281/zenodo.23371567",
       "identifier_type": "DOI",
       "relation_type": "References"
     }

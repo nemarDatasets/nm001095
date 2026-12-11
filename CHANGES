@@ -1,3 +1,8 @@
+1.0.2 2026-12-11
+  - Pinned exact Zenodo v2 DOI 10.5281/zenodo.23371567 (Version "2") in SourceDatasets, sourcedata/README, and .nemar/metadata.json (replacing concept DOI 10.5281/zenodo.17980607).
+  - Set descriptive Name "Motor BCI EEG Dataset - Dataset A (Calibration)" across dataset_description.json, README, .nemar/metadata.json, and NeuralReport, updated README Citation/HowToAcknowledge with exact Zenodo v2 title, removed unchanged-signal boilerplate and missing relative links, moved 240 .vhdr and report.html to regular Git (100644) with .gitattributes.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-12-11
   - Pinned exact Zenodo v2 DOI 10.5281/zenodo.23371567 (Version "2") in SourceDatasets and .nemar/metadata.json (replacing concept DOI 10.5281/zenodo.17980607).
   - Updated README Citation and HowToAcknowledge with exact Zenodo v2 dataset title and identified this NEMAR release separately as the Dataset_A.zip calibration subset; removed unchanged-signal boilerplate and added .gitattributes.

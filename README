@@ -1,17 +1,15 @@
-# Motor BCI Dataset - Dataset A (Calibration)
+# Motor BCI EEG Dataset - Dataset A (Calibration)
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: Motor BCI Dataset - Dataset A (Calibration). This deposit contains 30 participant(s); 240 EEG recording(s); task(s): lower, upper. Source record: https://zenodo.org/records/23371567.
+BIDS (raw) EEG dataset: Motor BCI EEG Dataset - Dataset A (Calibration) (calibration subset `Dataset_A.zip` of Zenodo v2). This deposit contains 30 participant(s); 240 EEG recording(s); task(s): lower, upper. Source record: https://zenodo.org/records/23371567.
 EEG recordings from 30 healthy volunteers performing the **calibration** stage of a
 simulated motor-rehabilitation BCI protocol, collected at the Centro de Ingeniería en
 Rehabilitación e Investigación Neuromusculares y Sensoriales (CIRINS), Facultad de
 Ingeniería, Universidad Nacional de Entre Ríos (FIUNER), Argentina.
 
 This is one of three sibling BIDS datasets from the same participants and the same
-~2-hour recording session; see `../Dataset_B` (open-loop) and `../Dataset_C`
-(closed-loop) for the other tasks, and the top-level `../README` for how the three
-relate.
+~2-hour recording session; the sibling open-loop (`Dataset_B`) and closed-loop (`Dataset_C`) tasks and top-level `README` remain on Zenodo v2 (`10.5281/zenodo.23371567`).
 
 ## Participants
 
@@ -60,7 +58,7 @@ TRIG/STATUS channels described in `channels.tsv`.
   without restarting the amplifier it gives their order and the pauses between
   them; it restarts when the amplifier is restarted, which happened within the
   session of 14 of the 30 participants. The recovered order, start time and
-  pause of every run are listed in `../derivatives/validation/09_session_runs.csv`.
+  pause of every run are listed in Zenodo v2 `derivatives/validation/09_session_runs.csv`.
 - Recorded EEG per participant totals ~50 min (Dataset_A ~25 min, B ~10 min,
   C ~14 min); in the 16 participants with an uninterrupted counter, the first to
   the last run spanned 60-119 min (median 70 min).
@@ -84,7 +82,7 @@ TRIG/STATUS channels described in `channels.tsv`.
   through the reference/ground). Its amplitude is small (median 0.42 uV, max 1.8 uV)
   relative to the EEG, it is not locked to the 50 Hz mains, and its source is
   instrumental/environmental. Per-recording frequency and amplitude are listed in
-  `../derivatives/validation/06_line_interference_18hz.csv` so it can be removed
+  Zenodo v2 `derivatives/validation/06_line_interference_18hz.csv` so it can be removed
   (e.g. by sinusoid fitting at that frequency) where relevant.
 
 ## Earlier release
@@ -93,14 +91,14 @@ The same recordings were first released on Zenodo in December 2025
 (https://doi.org/10.5281/zenodo.17980608), as continuous 32-channel recordings of the
 30 participants in FIF format, together with a five-channel subset (Cz, C3, C4, Fz and
 Pz) of 24 participants. Those files were derived from the same acquisition exports
-that are kept in `sourcedata/`. This BIDS release is a new version of that deposit:
+that are hosted in Zenodo v2 `sourcedata/`. This BIDS release is a new version of that deposit:
 same recordings, converted to BIDS directly from the original exports, with complete
 event annotations, metadata, technical validation and code. For new analyses it
 supersedes the earlier files.
 
 ## License
 
-Creative Commons Attribution 4.0 International (CC BY 4.0). See `CITATION.cff`.
+Creative Commons Attribution 4.0 International (CC BY 4.0). See Zenodo v2 `CITATION.cff`.
 
 ## Ethics
 
@@ -114,7 +112,7 @@ Quiroga Forero, Alejandro, Acevedo, Rubén Carlos, Rufiner, Hugo Leonardo. "An a
 
 ## Conversion
 
-Converted to BIDS EEG (`DatasetType`: `raw`) using Manual BIDS conversion without altering the underlying signal values.
+Converted to BIDS EEG (`DatasetType`: `raw`) from the Zenodo v2 `Dataset_A.zip` CSV acquisition exports into BrainVision format.
 
 ## Licence and ethics status (2026-12-04)
 
