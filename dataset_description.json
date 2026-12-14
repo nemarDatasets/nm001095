@@ -33,5 +33,6 @@
     "https://doi.org/10.5281/zenodo.23371567",
     "https://zenodo.org/records/23371567"
   ],
-  "HowToAcknowledge": "Please cite Zenodo v2 \"An annotated 32-channel EEG dataset of hand and ankle motor tasks for brain-computer interface feature-extraction benchmarking.\" (Quiroga Forero, A., Acevedo, R.C., & Rufiner, H.L., https://doi.org/10.5281/zenodo.23371567, Version 2); this NEMAR deposit is the calibration subset (Dataset_A.zip)."
+  "HowToAcknowledge": "Please cite Zenodo v2 \"An annotated 32-channel EEG dataset of hand and ankle motor tasks for brain-computer interface feature-extraction benchmarking.\" (Quiroga Forero, A., Acevedo, R.C., & Rufiner, H.L., https://doi.org/10.5281/zenodo.23371567, Version 2); this NEMAR deposit is the calibration subset (Dataset_A.zip).",
+  "DatasetDOI": "10.82901/nemar.nm001095"
 }
